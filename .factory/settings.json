@@ -1,0 +1,9 @@
+{
+  "install": ["npm ci"],
+  "verify": ["npm ci", "npx tsc --noEmit"],
+  "evidence": {
+    "platform": "mobile",
+    "eas_profile": "simulator",
+    "bundle_id": "io.callstack.sfmobileapp"
+  }
+}
