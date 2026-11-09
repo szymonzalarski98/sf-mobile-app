@@ -8,9 +8,11 @@
     "scheme": "sfmobileapp",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "io.callstack.sfmobileapp"
     },
     "android": {
+      "package": "io.callstack.sfmobileapp",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -37,6 +39,17 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "c7425e90-7299-41e6-8ac8-b6cdb6131b03"
+      }
+    },
+    "owner": "callstack.io"
   }
 }
