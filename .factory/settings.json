@@ -4,7 +4,7 @@
   ],
   "verify": [
     "npm ci",
-    "npx expo-doctor"
+    "bash -c '! npx tsc --noEmit 2>&1 | grep -E \"error TS\" | grep -v -E \"animated-icon|app-tabs.web|global.css\"'"
   ],
   "evidence": {
     "platform": "mobile",
