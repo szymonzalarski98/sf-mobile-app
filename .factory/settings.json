@@ -4,7 +4,7 @@
   ],
   "verify": [
     "npm ci",
-    "npx tsc --noEmit"
+    "npx expo-doctor"
   ],
   "evidence": {
     "platform": "mobile",
